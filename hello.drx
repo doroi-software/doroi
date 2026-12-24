@@ -1,0 +1,5 @@
+name = "Darshan"
+say "Hello " + name
+
+age = 10
+say age + 5
